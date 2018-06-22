@@ -1,0 +1,19 @@
+# Mail-Backup
+Is just a small python script to backup all your mails.
+
+My python skills aren't geek like. Don't be affraid about the bad coing style.
+
+# How to use
+Before you can use it, you have to run the init part.
+
+`python MailBackup.py init`
+
+After initialization you can modify your data (add mail, set base-path, ...) or run the backup.
+`python MailBackup.py modify`
+
+
+Or just run it without an additional argument and use the menu.
+
+`python MailBackup.py`
+
+
