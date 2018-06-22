@@ -1,7 +1,7 @@
 # Mail-Backup
 Is just a small python script to backup all your mails.
 
-My python skills aren't geek like. Don't be affraid about the bad coing style.
+My python skills aren't geek like. Don't be affraid about the bad coding style.
 
 # How to use
 Before you can use it, you have to run the init part.
