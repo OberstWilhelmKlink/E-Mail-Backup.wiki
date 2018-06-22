@@ -9,7 +9,8 @@ Before you can use it, you have to run the init part.
 `python MailBackup.py init`
 
 After initialization you can modify your data (add mail, set base-path, ...) or run the backup.
-`python MailBackup.py modify`
+`python MailBackup.py edit`
+`python MailBackup.py run`
 
 
 Or just run it without an additional argument and use the menu.
